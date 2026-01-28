@@ -1,0 +1,47 @@
+# Build and install directories
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.egg
+dist/
+
+# IDE
+.vscode-server/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Submodule modifications
+protobuf/
+
+# System files
+.bash_history
+.bash_logout
+.bashrc
+.cache/
+.config/
+.dbus/
+.dotnet/
+.local/
+.profile
+.sudo_as_admin_successful
+.wget-hsts
+.wsl-config
+.vscode-server/
+
+# ROS2
+.ros/
+.rviz2/
+
+# Zone identifier
+*.Zone.Identifier
